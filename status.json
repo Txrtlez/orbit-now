@@ -1,0 +1,108 @@
+{
+  "format": "orbit-now-pipeline-status",
+  "version": 1,
+  "generatedAt": "2026-12-19T15:55:19.384Z",
+  "catalogObjectCount": 19766,
+  "sources": [
+    {
+      "id": "iridium-33-debris",
+      "lastRequestAt": "2026-12-19T15:55:04.847Z",
+      "lastSuccessAt": "2026-12-19T15:55:04.847Z",
+      "lastOutcome": "ok",
+      "lastDetail": "108 element sets accepted from 108 rows.",
+      "rowCount": 108,
+      "acceptedCount": 108,
+      "rejected": {}
+    },
+    {
+      "id": "cosmos-2251-debris",
+      "lastRequestAt": "2026-12-19T15:55:08.239Z",
+      "lastSuccessAt": "2026-12-19T15:55:08.239Z",
+      "lastOutcome": "ok",
+      "lastDetail": "581 element sets accepted from 581 rows.",
+      "rowCount": 581,
+      "acceptedCount": 581,
+      "rejected": {}
+    },
+    {
+      "id": "fengyun-1c-debris",
+      "lastRequestAt": "2026-12-19T15:55:11.489Z",
+      "lastSuccessAt": "2026-12-19T15:55:11.489Z",
+      "lastOutcome": "ok",
+      "lastDetail": "1996 element sets accepted from 1996 rows.",
+      "rowCount": 1996,
+      "acceptedCount": 1996,
+      "rejected": {}
+    },
+    {
+      "id": "active",
+      "lastRequestAt": "2026-12-19T15:55:14.765Z",
+      "lastSuccessAt": "2026-12-19T15:55:14.765Z",
+      "lastOutcome": "ok",
+      "lastDetail": "16954 element sets accepted from 16954 rows.",
+      "rowCount": 16954,
+      "acceptedCount": 16954,
+      "rejected": {}
+    },
+    {
+      "id": "visual",
+      "lastRequestAt": "2026-12-19T15:55:19.268Z",
+      "lastSuccessAt": "2026-12-19T15:55:19.268Z",
+      "lastOutcome": "ok",
+      "lastDetail": "155 element sets accepted from 155 rows.",
+      "rowCount": 155,
+      "acceptedCount": 155,
+      "rejected": {}
+    },
+    {
+      "id": "satcat-iridium-33-debris",
+      "lastRequestAt": "2026-12-19T09:14:26.023Z",
+      "lastSuccessAt": "2026-12-19T09:14:26.023Z",
+      "lastOutcome": "ok",
+      "lastDetail": "657 catalog records accepted from 657 rows.",
+      "rowCount": 657,
+      "acceptedCount": 657,
+      "rejected": {}
+    },
+    {
+      "id": "satcat-cosmos-2251-debris",
+      "lastRequestAt": "2026-12-19T09:14:29.226Z",
+      "lastSuccessAt": "2026-12-19T09:14:29.226Z",
+      "lastOutcome": "ok",
+      "lastDetail": "1715 catalog records accepted from 1715 rows.",
+      "rowCount": 1715,
+      "acceptedCount": 1715,
+      "rejected": {}
+    },
+    {
+      "id": "satcat-fengyun-1c-debris",
+      "lastRequestAt": "2026-12-19T09:14:32.470Z",
+      "lastSuccessAt": "2026-12-19T09:14:32.470Z",
+      "lastOutcome": "ok",
+      "lastDetail": "3533 catalog records accepted from 3533 rows.",
+      "rowCount": 3533,
+      "acceptedCount": 3533,
+      "rejected": {}
+    },
+    {
+      "id": "satcat-active",
+      "lastRequestAt": "2026-12-19T09:14:35.889Z",
+      "lastSuccessAt": "2026-12-19T09:14:35.889Z",
+      "lastOutcome": "ok",
+      "lastDetail": "17618 catalog records accepted from 17618 rows.",
+      "rowCount": 17618,
+      "acceptedCount": 17618,
+      "rejected": {}
+    },
+    {
+      "id": "satcat-visual",
+      "lastRequestAt": "2026-12-19T09:14:39.311Z",
+      "lastSuccessAt": "2026-12-19T09:14:39.311Z",
+      "lastOutcome": "ok",
+      "lastDetail": "157 catalog records accepted from 157 rows.",
+      "rowCount": 157,
+      "acceptedCount": 157,
+      "rejected": {}
+    }
+  ]
+}
